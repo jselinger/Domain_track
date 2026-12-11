@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config.*\.php|bootstrap\.php|collector\.php|schema\.sql|composer\..*|README\.md)$">
+Require all denied
+</FilesMatch>
